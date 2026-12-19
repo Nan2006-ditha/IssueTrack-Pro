@@ -2,7 +2,7 @@
 
 A simple bug and task tracker built with **MongoDB, Express.js, React.js and Node.js** for the Frigga Cloud Software Developer Intern assessment.
 
-🔗 Repository: https://github.com/Kiranthr/frigga-issue-tracker
+🔗 Repository:https://github.com/Nan2006-ditha/IssueTrack-Pro
 
 ## 🎯 Problem statement
 
@@ -212,6 +212,4 @@ Other AI assistants (Claude, ChatGPT and Copilot) were also used for planning, U
 - Open the app at `http://localhost:5173` (`127.0.0.1` is blocked by CORS in this setup)
 - Newest/oldest sorting is not implemented (see Code0 activity 2)
 
-## 👤 Author
 
-Thenipalli Kiran Kumar
